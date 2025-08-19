@@ -7,7 +7,7 @@ It helps HR managers and leadership teams identify workforce patterns, attrition
 
 ## Dashboard (Tableau Public)
 
-* [HR Performance Dashboard](https://public.tableau.com/app/profile/ajinkya.ghorpade5544/viz/HRPerformanceDashboard_17339834705580/HRAnalytics)
+* [HR Performance Dashboard](https://public.tableau.com/app/profile/noopura.vaidya/viz/HRPerformanceDashboard_17554439514310/HRAnalytics)
 
 ## Preview (Screenshot)
 
